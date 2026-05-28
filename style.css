@@ -36,6 +36,14 @@ body {
 	font-size: 1.5em;
 }
 
+#palette-section {
+	width: max-content;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+	justify-self: center;
+	gap: 25px;
+}
+
 .palette {
 	width: max-content;
 	display: grid;
@@ -53,6 +61,5 @@ body {
 	background-color: antiquewhite;
 	width: max-content;
 	height: max-content;
-	padding: 25px;
-	margin: 25px;
+
 }

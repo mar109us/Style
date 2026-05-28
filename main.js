@@ -6,7 +6,7 @@ const output = document.getElementById("output");
 colour.addEventListener("click", showPalette);
 
 function showPalette() {
-	palette.innerHTML += `
+	palette.innerHTML = `
 	<div class="palette" id="1">
 		<div id="colour-square" style="background-color:#1d2021;"></div>
 		<div id="colour-square" style="background-color:#cc241d;"></div>
@@ -32,11 +32,10 @@ function showPalette() {
 	const p1 = document.getElementById("1");
 	p1.addEventListener("click", showP1);
 }
-showPalette();
 
 function showP1() {
 	output.innerHTML = `
-<pre>
+<pre style="padding:25px;margin:25px;">
 :root {
 	--black: #1d2021;
 	--darkGray: #928374;
@@ -59,4 +58,3 @@ function showP1() {
 
 `;
 }
-showP1();
