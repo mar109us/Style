@@ -1,0 +1,58 @@
+:root {
+	--black: #1d2021;
+	--darkGray: #928374;
+	--lightGray: #a89984;
+	--white: #ebdbb2;
+	--darkRed: #cc241d;
+	--darkPurple: #b16286;
+	--darkBlue: #458588;
+	--darkYellow: #d79921;
+	--darkGreen: #98971a;
+	--darkTeal: #689d6a;
+	--lightRed: #fb4934;
+	--lightPurple: #d3869b;
+	--lightBlue: #83a598;
+	--lightYellow: #fabd2f;
+	--lightGreen: #b8bb26;
+	--lightTeal: #8ec07c;
+}
+
+body {
+	background-color: rgb(44, 44, 44);
+}
+
+.row {
+	margin: 30px;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+}
+
+.row button {
+	width: 200px;
+	height: 50px;
+	background-color: rgb(182, 175, 167);
+	color: rgb(0, 0, 0);
+	font-size: 1.5em;
+}
+
+.palette {
+	width: max-content;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+#colour-square {
+	border: solid 1px rgb(0, 0, 0);
+	width: 50px;
+	height: 50px;
+}
+
+#output {
+	justify-self: center;
+	background-color: antiquewhite;
+	width: max-content;
+	height: max-content;
+	padding: 25px;
+	margin: 25px;
+}
